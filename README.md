@@ -109,13 +109,6 @@ wormhole  ← گزینه ۱
 | لاگ | `journalctl -fu gost-server-mws-8443.service` |
 | مدیریت | `wormhole` |
 
----
-
-## 📱 پشتیبانی
-
-- **گیت‌هاب:** [isajad7/Gost-Wormhole](https://github.com/isajad7/Gost-Wormhole)
-- **تلگرام:** [@Gost_Wormhole](https://t.me/Gost_Wormhole)
-
 ## 📜 مجوز
 
 MIT
