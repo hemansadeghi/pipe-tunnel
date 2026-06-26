@@ -34,9 +34,9 @@ readonly GITHUB_URL="https://github.com/ginuerzh/gost/releases/download/v2.11.5/
 
 # --- Protocol Definitions ---
 declare -Ar PROTO_SCHEMES=(
-    ["kcp-fec"]="relay+kcp|mode=manual&resend=0&nc=1&dshard=10&pshard=3&mtu=1350&sndwnd=1024&rcvwnd=1024&keepalive=true"
-    ["kcp-classic"]="relay+kcp|mode=fast&resend=2&interval=20&mtu=1350&sndwnd=512&rcvwnd=512&keepalive=true"
-    ["quic"]="relay+quic|keepalive=true&timeout=60s&sndwnd=4096&rcvwnd=4096&mtu=1350&congestion_control=true"
+    ["kcp-fec"]="relay+kcp|mode=manual&resend=0&nc=1&dshard=10&pshard=3&mtu=1400&sndwnd=2048&rcvwnd=2048&nodelay=1&interval=10&keepalive=true"
+    ["kcp-classic"]="relay+kcp|mode=fast2&resend=2&interval=10&mtu=1400&sndwnd=2048&rcvwnd=2048&nodelay=1&nc=1&keepalive=true"
+    ["quic"]="relay+quic|keepalive=true&timeout=30s&sndwnd=8192&rcvwnd=8192&mtu=1400&congestion_control=true&maxStreams=100"
     ["mw"]="relay+mw|keepalive=true&ping=30&mbind=true"
     ["grpc"]="relay+grpc|keepalive=true&ping=30"
 )

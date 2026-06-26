@@ -296,11 +296,11 @@ select_protocol_menu() {
     read -p " ${ICON_ARROW} Select protocol [1-4]: " choice </dev/tty
 
     case "${choice}" in
-        1) echo "relay+kcp|mode=fast2&crypt=chacha20-ietf-poly1305&mtu=1350&sndwnd=1024&rcvwnd=1024&dshard=10&pshard=5&keepalive=true" ;;
+        1) echo "relay+kcp|mode=fast2&crypt=chacha20-ietf-poly1305&mtu=1400&sndwnd=2048&rcvwnd=2048&dshard=10&pshard=3&nodelay=1&resend=2&interval=10&keepalive=true&nc=1" ;;
         2) echo "relay+grpc|keepalive=true&ping=30" ;;
-        3) echo "relay+mw|keepalive=true&mbind=true" ;;
-        4) echo "relay+mws|keepalive=true&ping=30" ;;
-        *) echo "relay+kcp|mode=fast2&crypt=chacha20-ietf-poly1305&mtu=1350&sndwnd=1024&rcvwnd=1024&dshard=10&pshard=5&keepalive=true" ;;
+        3) echo "relay+mw|keepalive=true&ping=30&mbind=true" ;;
+        4) echo "relay+mws|keepalive=true&ping=30&mbind=true" ;;
+        *) echo "relay+kcp|mode=fast2&crypt=chacha20-ietf-poly1305&mtu=1400&sndwnd=2048&rcvwnd=2048&dshard=10&pshard=3&nodelay=1&resend=2&interval=10&keepalive=true&nc=1" ;;
     esac
 }
 
